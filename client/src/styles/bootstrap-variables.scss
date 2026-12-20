@@ -37,7 +37,8 @@ $navbar-dark-toggler-border-color: transparent;
 
 // cards
 $card-title-spacer-y: 0.25rem;
-$card-border-width: 0;
+// 0px, not 0: Bootstrap subtracts this from a radius inside calc(), and "calc(x - 0)" is invalid CSS.
+$card-border-width: 0px;
 $card-spacer-y: 2rem;
 $card-cap-bg: white;
 
