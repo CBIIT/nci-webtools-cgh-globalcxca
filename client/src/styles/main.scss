@@ -1,7 +1,9 @@
 @import "./bootstrap-variables.scss";
-@import "~bootstrap/scss/bootstrap";
+@import "bootstrap/scss/bootstrap";
 @import "./bootstrap-theme.scss";
-@import "~bootstrap-icons/font/bootstrap-icons.scss";
+// The package path, so that the build finds the icon font files (the default is relative to the package).
+$bootstrap-icons-font-dir: "bootstrap-icons/font/fonts";
+@import "bootstrap-icons/font/bootstrap-icons.scss";
 
 /* Add these styles to your CSS file or inline styles */
 .pie-chart-container {
